@@ -15,14 +15,15 @@ Para replicar este proyecto, realiza las siguientes conexiones en el Arduino UNO
 
 ```mermaid
 graph TD;
-    Android[📱 App Android] -- Bluetooth (Inalámbrico) --> HC05[📡 Módulo HC-05];
-    HC05 -- Serial RX/TX --> Arduino[🤖 Arduino Uno];
+    Android[📱 App Android] -- "Bluetooth (inalámbrico)" --> HC05[📡 Módulo HC-05];
+    HC05 -- "Serial RX/TX" --> Arduino[🤖 Arduino Uno];
     
-    Arduino -- Pin 13 --> Rele[💡 Relé 220V (Luz)];
-    Arduino -- Pin 12 --> Motor[💨 Motor DC (Ventilador)];
-    Arduino -- Pin 9 --> Servo1[🚪 Servo Puerta];
-    Arduino -- Pin 10 --> Servo2[🚗 Servo Garage];
+    Arduino -- "Pin 13" --> Rele["💡 Relé 220V (Luz)"];
+    Arduino -- "Pin 12" --> Motor["💨 Motor DC (Ventilador)"];
+    Arduino -- "Pin 9" --> Servo1[🚪 Servo Puerta];
+    Arduino -- "Pin 10" --> Servo2[🚗 Servo Garage];
     
     style Android fill:#a2fca2,stroke:#333,stroke-width:2px;
     style Arduino fill:#3670A0,stroke:#333,stroke-width:2px,color:#fff;
     style Rele fill:#ffdd54,stroke:#333;
+```
